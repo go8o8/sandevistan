@@ -996,7 +996,7 @@ function endSandevistan() {
 
 function startCyberpsycho() {
   st.psyUntil = performance.now() + P.psyDuration * 1000;
-  sfx.play('psy', P.psyVolume);
+  if (P.psyEnable) sfx.play('psy', P.psyVolume);   // eye glitch off → no cyberpsycho sound either
   updateCountInfo();
 }
 

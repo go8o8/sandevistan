@@ -71,6 +71,7 @@ button.ghost { background: transparent; }
 #log { list-style: none; padding: 0; margin: 14px 0 0; font: 12px/1.6 ui-monospace, Consolas, monospace; color: var(--dim); max-height: 180px; overflow: auto; }
 #log li.err { color: var(--psy); }
 #log li.ok { color: var(--accent); }
+.disclaimer { margin: 14px 0 0; font-size: 11px; line-height: 1.5; color: var(--dim); opacity: 0.8; }
 
 /* language picker + panel footer */
 .head-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }

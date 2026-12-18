@@ -233,6 +233,7 @@ const TEXT = {
   pauseBadge: { ko: '❚❚ 정지 · S로 재개', en: '❚❚ Paused · S to resume' },
   intro: { ko: '눈썹을 찌푸리면 산데비스탄 모드가 켜집니다. 배경이 초록빛으로 멈추고, 움직임의 잔상이 남습니다.', en: 'Frown to start the Sandevistan mode. The background freezes in green and your movement leaves afterimages.' },
   introTip: { ko: '시작하면 먼저 배경을 학습합니다. 카메라 화면 밖으로 잠깐 비켜 서서 배경 학습이 100%가 되면 산데비스탄을 쓸 수 있습니다. 학습한 배경과 비교해서 사람 윤곽을 더 깔끔하게 잘라냅니다.', en: 'First the background is learned. Step out of the camera view for a moment; when learning reaches 100% you can use Sandevistan. Comparing with the learned background gives a cleaner person outline.' },
+  disclaimer: { ko: 'Cyberpunk 2077과 Cyberpunk: Edgerunners를 바탕으로 만든 비공식 팬 작품이며, CD PROJEKT RED의 승인이나 보증을 받지 않았습니다. Cyberpunk 2077 © CD PROJEKT S.A.', en: 'This is an unofficial fan work based on Cyberpunk 2077 and Cyberpunk: Edgerunners, and is not approved/endorsed by CD PROJEKT RED. Cyberpunk 2077 © CD PROJEKT S.A.' },
   camera: { ko: '카메라', en: 'Camera' },
   defaultCamera: { ko: '기본 카메라', en: 'Default camera' },
   cameraN: { ko: '카메라 {n} (이름은 권한 허용 후 표시)', en: 'Camera {n} (name shown after permission)' },

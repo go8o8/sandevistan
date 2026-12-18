@@ -2,14 +2,50 @@
  "text": {
   "ko": {
    "t:kTrigger": "산데비스탄",
-   "t:kPsy": "사이버 사이코",
    "p:colorTol:label": "배경과 구분 기준",
    "p:handColorTol:label": "배경과 구분 기준",
    "p:handColorTol:tip": "손과 배경을 색 차이로 구분하는 기준입니다. 손가락 사이가 잘 안 열리면 내리고, 손가락이 깎이면 올리세요.",
    "g:psychosis:title": "사이버 사이코 눈",
-   "p:smearGlitch:tip": "발동 중 마스크가 잘못된 부분을 글리치 효과로 보이게 합니다. 값이 높을수록 글리치가 늘어나고, 0이면 끕니다."
+   "p:smearGlitch:tip": "발동 중 마스크가 잘못된 부분을 글리치 효과로 보이게 합니다. 값이 높을수록 글리치가 늘어나고, 0이면 끕니다.",
+   "p:psyEnable:tip": "켜면 사이버사이코 상태 동안 눈 글리치를 보여 줍니다.",
+   "p:psyEnable:label": "사이버사이코 사용",
+   "p:psyAfter:tip": "산데비스탄을 이 횟수만큼 쓰면 사이버사이코 상태가 됩니다.",
+   "t:kTriggerTip": "바로 산데비스탄을 발동합니다.",
+   "t:kPsyTip": "바로 사이버사이코 상태가 됩니다.",
+   "p:psyAfter:label": "사이버사이코 기준 (사용 횟수)",
+   "t:kRelearnTip": "학습한 배경을 지우고 다시 학습합니다.",
+   "p:duration:tip": "산데비스탄 모드가 지속되는 시간입니다.",
+   "p:debugView:tip": "마스크와 배경이 어떻게 인식되는지 확인하는 화면입니다. 사람 마스크를 선택한 후 아래 값들을 조절하여 사람 윤곽을 다듬어 보세요. 평소에는 끄기로 두세요.",
+   "p:colorTol:tip": "사람과 배경을 색 차이로 구분하는 기준입니다. 그림자나 배경이 붙으면 올리고, 배경과 비슷한 색의 옷이 깎이면 내리세요.",
+   "p:handWidth:tip": "손가락의 두께를 조절합니다.",
+   "p:psyExpand:label": "눈 범위 (px)",
+   "p:psyExpand:tip": "눈으로 인식할 범위를 조절합니다.",
+   "p:psyFeather:tip": "눈 윤곽을 부드럽게 하는 정도입니다.",
+   "p:psyFeather:label": "눈 윤곽 흐림 (px)"
   },
-  "en": {}
+  "en": {
+   "t:kTrigger": "Sandevistan",
+   "p:colorTol:label": "Background Separation",
+   "p:handColorTol:label": "Background Separation",
+   "p:handColorTol:tip": "Threshold for telling the hands apart from the background by colour difference. Lower it if gaps between fingers stay closed; raise it if fingers get cut.",
+   "g:psychosis:title": "Cyberpsycho Eyes",
+   "p:smearGlitch:tip": "During the mode, shows the wrongly masked parts as a glitch effect. Higher = more glitch, 0 = off.",
+   "p:psyEnable:tip": "When on, shows the eye glitch during the cyberpsycho state.",
+   "p:psyEnable:label": "Use Cyberpsycho",
+   "p:psyAfter:tip": "Using Sandevistan this many times puts you into the cyberpsycho state.",
+   "t:kTriggerTip": "Starts Sandevistan right away.",
+   "t:kPsyTip": "Enters the cyberpsycho state right away.",
+   "p:psyAfter:label": "Cyberpsycho Threshold (Uses)",
+   "t:kRelearnTip": "Clears the learned background and learns it again.",
+   "p:duration:tip": "How long the Sandevistan mode lasts.",
+   "p:debugView:tip": "A view for checking how the mask and background are recognised. Choose Person mask, then adjust the values below to refine your outline. Keep it off normally.",
+   "p:colorTol:tip": "Threshold for telling the person apart from the background by colour difference. Raise it if shadows or background stick to you; lower it if clothes similar to the background get cut.",
+   "p:handWidth:tip": "Adjusts the thickness of the fingers.",
+   "p:psyExpand:label": "Eye Area (px)",
+   "p:psyExpand:tip": "Adjusts how large an area is recognised as the eye.",
+   "p:psyFeather:tip": "How much the eye outline is softened.",
+   "p:psyFeather:label": "Eye Edge Softness (px)"
+  }
  },
  "order": {
   "quick": [
