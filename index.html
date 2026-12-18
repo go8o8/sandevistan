@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandevistan Web</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="view"></canvas>
+  <div id="pauseBadge" class="hidden" data-i18n="pauseBadge"></div>
+  <div id="learnBanner" class="hidden"></div>
+</div>
+
+<aside id="panel" class="hidden">
+  <div class="panel-head">
+    <div class="head-row">
+      <strong>Sandevistan</strong>
+      <select class="langSel" aria-label="Language"><option value="ko">한국어</option><option value="en">English</option></select>
+    </div>
+  </div>
+  <div id="quick" data-ocont="quickTop">
+    <div id="status" data-i18n-title="statusTip" data-oid="status" data-edit="t:statusBrow|t:statusUses|t:statusTip"></div>
+    <div id="quickParams" data-oid="quickParams"></div>
+    <div class="keybtns" data-oid="keys" data-ocont="keys">
+      <button id="kTrigger" data-i18n-title="kTriggerTip" data-oid="kTrigger" data-edit="t:kTrigger|t:kTriggerTip"><span data-i18n="kTrigger"></span><kbd>Space</kbd></button>
+      <button id="kPause" data-i18n-title="kPauseTip" data-oid="kPause" data-edit="t:kPause|t:kResume|t:kPauseTip"><span id="kPauseLabel" data-i18n="kPause"></span><kbd>S</kbd></button>
+      <button id="kPsy" data-i18n-title="kPsyTip" data-oid="kPsy" data-edit="t:kPsy|t:kPsyTip"><span data-i18n="kPsy"></span><kbd>P</kbd></button>
+      <button id="kRelearn" data-i18n-title="kRelearnTip" data-oid="kRelearn" data-edit="t:kRelearn|t:kRelearnTip"><span data-i18n="kRelearn"></span><kbd>B</kbd></button>
+      <button id="kPanel" data-i18n-title="kPanelTip" data-oid="kPanel" data-edit="t:kPanel|t:kPanelTip"><span data-i18n="kPanel"></span><kbd>H</kbd></button>
+      <button id="kFull" data-i18n-title="kFullTip" data-oid="kFull" data-edit="t:kFull|t:kFullTip"><span data-i18n="kFull"></span><kbd>F</kbd></button>
+    </div>
+    <button id="advToggle" class="ghost" data-i18n-title="advTip" data-oid="advToggle" data-edit="t:advOpen|t:advClose|t:advTip"></button>
+  </div>
+  <div id="advanced" class="hidden">
+  <div id="groups"></div>
+  <div class="panel-foot" data-ocont="foot">
+    <button id="saveDefaults" class="ghost" data-i18n="saveDefaults" data-i18n-title="saveDefaultsTip" data-oid="saveDefaults" data-edit="t:saveDefaults|t:saveDefaultsTip"></button>
+    <span id="defaultsInfo" class="info" data-oid="defaultsInfo"></span>
+    <button id="resetParams" class="ghost" data-i18n="resetParams" data-i18n-title="resetParamsTip" data-oid="resetParams" data-edit="t:resetParams|t:resetParamsTip"></button>
+  </div>
+  </div>
+</aside>
+<button id="panelToggle" class="hidden" data-i18n-title="panelToggle">☰</button>
+
+<div id="start">
+  <div class="card">
+    <div class="head-row">
+      <h1>Sandevistan Web</h1>
+      <select class="langSel" aria-label="Language"><option value="ko">한국어</option><option value="en">English</option></select>
+    </div>
+    <p data-i18n="intro"></p>
+    <p class="tip" data-i18n="introTip"></p>
+    <div class="camsel">
+      <label for="camSelect" data-i18n="camera"></label>
+      <select id="camSelect"><option value="" data-i18n="defaultCamera"></option></select>
+      <button id="camRefresh" class="ghost" data-i18n="camRefresh" data-i18n-title="camRefreshTip"></button>
+    </div>
+    <div class="btns">
+      <button id="startCam" data-i18n="startCam"></button>
+      <label class="filebtn"><span data-i18n="startFile"></span><input id="startFile" type="file" accept="video/*"></label>
+    </div>
+    <ul id="log"></ul>
+  </div>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

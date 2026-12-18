@@ -1,0 +1,29 @@
+{
+ "text": {
+  "ko": {
+   "t:kTrigger": "산데비스탄",
+   "t:kPsy": "사이버 사이코",
+   "p:colorTol:label": "배경과 구분 기준",
+   "p:handColorTol:label": "배경과 구분 기준",
+   "p:handColorTol:tip": "손과 배경을 색 차이로 구분하는 기준입니다. 손가락 사이가 잘 안 열리면 내리고, 손가락이 깎이면 올리세요.",
+   "g:psychosis:title": "사이버 사이코 눈",
+   "p:smearGlitch:tip": "발동 중 마스크가 잘못된 부분을 글리치 효과로 보이게 합니다. 값이 높을수록 글리치가 늘어나고, 0이면 끕니다."
+  },
+  "en": {}
+ },
+ "order": {
+  "quick": [
+   "p:threshold",
+   "p:psyEnable",
+   "p:psyAfter"
+  ],
+  "keys": [
+   "kTrigger",
+   "kPsy",
+   "kRelearn",
+   "kPause",
+   "kFull",
+   "kPanel"
+  ]
+ }
+}
