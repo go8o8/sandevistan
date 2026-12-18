@@ -71,6 +71,11 @@ button.ghost { background: transparent; }
 #log { list-style: none; padding: 0; margin: 14px 0 0; font: 12px/1.6 ui-monospace, Consolas, monospace; color: var(--dim); max-height: 180px; overflow: auto; }
 #log li.err { color: var(--psy); }
 #log li.ok { color: var(--accent); }
+a.insta { color: var(--accent); text-decoration: none; font: 12px/1.4 system-ui, sans-serif; }
+a.insta:hover { text-decoration: underline; }
+.credit { margin: 14px 0 0; }
+#instaStage { position: fixed; left: 12px; bottom: 10px; padding: 3px 8px; background: #0008; border-radius: 6px; opacity: 0.75; z-index: 5; }
+#instaStage:hover { opacity: 1; }
 .disclaimer { margin: 14px 0 0; font-size: 11px; line-height: 1.5; color: var(--dim); opacity: 0.8; }
 
 /* language picker + panel footer */
