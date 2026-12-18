@@ -64,8 +64,8 @@ export const PARAMS = [
   { k: 'psyVolume', g: 'sound', min: 0, max: 1, step: 0.01, def: 1 },
 
   // Cyberpsychosis eyes
+  { k: 'psyForce', g: 'psychosis', noSave: true, type: 'bool', def: false },
   { k: 'psyDuration', g: 'psychosis', dev: true, min: 0.1, max: 10, step: 0.1, def: 2 },
-  { k: 'psyForce', g: 'psychosis', dev: true, type: 'bool', def: false },
   { k: 'psyHold', g: 'psychosis', dev: true, min: 0, max: 2, step: 0.01, def: 0.3 },
   { k: 'psyCopies', g: 'psychosis', dev: true, type: 'int', min: 0, max: 6, step: 1, def: 3 },
   { k: 'psySpread', g: 'psychosis', dev: true, min: 0, max: 2, step: 0.01, def: 1 },
@@ -152,7 +152,8 @@ export function loadParams() {
     splitVolume(saved);
     // v6: removed settings (fixed values now) are simply ignored; nothing to migrate
     // deployed site: developer-only settings always keep the saved defaults
-    for (const d of PARAMS) if ((DEV || !d.dev) && d.k in saved && validValue(d, saved[d.k])) p[d.k] = saved[d.k];
+    // noSave: a preview switch that always starts off
+    for (const d of PARAMS) if ((DEV || !d.dev) && !d.noSave && d.k in saved && validValue(d, saved[d.k])) p[d.k] = saved[d.k];
   } catch (e) { /* storage unavailable: use defaults */ }
   return p;
 }

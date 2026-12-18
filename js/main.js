@@ -1112,7 +1112,7 @@ function updateLogic(now, dt) {
 
   // psychosis eyes gate (eye wide / cyberpsycho mode / forced), lagged
   const psyMode = now < st.psyUntil;
-  const gate = P.psyEnable && (psyMode || P.psyForce);
+  const gate = P.psyForce || (P.psyEnable && psyMode);   // the preview works even with the eye glitch off
   if (gate) st.psyAmt += (1 - st.psyAmt) * (1 - Math.exp(-dt / 0.04));
   else st.psyAmt *= Math.exp(-dt / Math.max(0.01, P.psyHold));
   if (st.psyAmt < 0.001) st.psyAmt = 0;

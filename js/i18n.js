@@ -156,8 +156,8 @@ const PARAM_TEXT = {
     en: ['Cyberpsycho Eye Glitch', 'On: the eye glitch is shown during the cyberpsycho mode. Off: only the sound plays.'],
   },
   psyForce: {
-    ko: ['항상 켜기 (미리보기)', '모드와 관계없이 눈 글리치를 계속 보여 줍니다. 눈 글리치 값을 조정할 때 쓰세요.'],
-    en: ['Always On (Preview)', 'Shows the eye glitch all the time, for adjusting its settings.'],
+    ko: ['눈 글리치 미리보기', '켜 두는 동안 눈 글리치를 계속 보여 줍니다. 아래 값을 조절하며 확인하세요. 페이지를 새로 열면 꺼집니다.'],
+    en: ['Eye Glitch Preview', 'Shows the eye glitch while it is on, so you can check the settings below. It turns off when the page is reopened.'],
   },
   psyHold: {
     ko: ['꺼지는 시간 (초)', '사이버사이코 모드가 끝난 뒤 눈 글리치가 서서히 사라지는 시간입니다.'],
